@@ -19,8 +19,6 @@ from .database import get_db
 from .errors import AppError
 from .models import User
 
-# Access tokens presented to /auth/logout are recorded here so they can no
-# longer be used.
 _revoked_tokens: set[str] = set()
 
 _PBKDF2_ROUNDS = 100_000
